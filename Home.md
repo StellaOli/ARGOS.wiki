@@ -1,0 +1,45 @@
+ #  **Processo de análise e revisão da partida**
+  
+
+-	Detalhamento das tarefas do processo de análise/revisão humana 
+Processo de análise e revisão da partida: Quando começar a partida, o juiz deve inicializar o programa, em que terá a computação gráfica da partida em tempo real. O Juiz pode pedir revisão ou análise gráfica de uma determinada ação dentro do jogo.
+
+1. Tarefa: **Início da partida.** </br>
+***
+
+     Dados de entrada: Juiz aperta um botão no apito. 
+     Detalhamento do passo a passo da tarefa: O botão envia um sinal para o sistema. 
+     Dados de Saída: O sistema inicia. 
+
+2. Tarefa: **Gravação e Análise da partida.** </br>
+***
+
+    Dados de entrada: Imagens adquiridas pelo sistema. 
+    Detalhamento do passo a passo da tarefa: O sistema analisa a partida e procura por anomalias. 
+    Dados de Saída: Mensagem de aviso. 
+
+
+3. Tarefa: **Análise sobre a gravação.** </br>
+***
+
+    Dados de entrada: Imagens fornecidas pelo sistema. 
+    Detalhamento do passo a passo da tarefa: O juiz analisa o que o sistema apontou como uma quebra de regra e toma sua decisão. 
+    Dados de Saída: Feedback para o sistema dizendo se a notificação veio com informação correta. 
+
+
+4. Tarefa: ** Salvar o Feedback.** </br>
+***
+
+    Dados de entrada: Mensagem enviada pelo juiz.
+    Detalhamento do passo a passo da tarefa: O sistema salva a mensagem para calcular sua taxa de acerto e melhorar suas análises. 
+    Dados de Saída: Pergunta se a partida terminou. 
+
+
+5. Tarefa: **Fim da partida.** </br>
+***
+
+     Dados de entrada: Juiz finaliza a partida. 
+     Detalhamento do passo a passo da tarefa: A partida acaba e uma notificação é enviada. 
+     Dados de Saída: Notificação avisando o sistema do término. 
+
+
