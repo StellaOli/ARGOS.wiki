@@ -1,0 +1,5 @@
+# Modelo de Processo de Software
+
+## O modelo implementado será o **Scrum**.
+O sistema Argos é alimentado pela inovação, portanto, ter um modelo ágil que preza por iteração e incrementação enquanto recebe feedback frequentes é a melhor escolha. 
+- Por ser um sistema responsável por análises feitas através da computação gráfica, as sprints beneficiam o desenvolvimento de qualidade do sistema.
